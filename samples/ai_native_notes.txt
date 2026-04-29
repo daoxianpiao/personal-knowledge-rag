@@ -1,0 +1,7 @@
+AI Native 应用开发工程师需要掌握 Python、FastAPI、基础前端、数据库、Docker 和大模型 API。
+
+RAG 系统的核心流程包括：文档上传、文本解析、文档切分、向量或关键词检索、把相关片段放入 Prompt、生成带引用的回答。
+
+对于本科生求职，建议先完成三个项目：简历 JD 匹配助手、个人知识库 RAG 问答系统、轻量 Agent 工具调用系统。每个项目都应该有 README、截图、测试、Docker 运行方式和 GitHub 提交记录。
+
+面试时可以这样表达：我使用 FastAPI 封装 AI 能力，使用 SQLite 保存业务数据，用 Docker Compose 保证可复现运行，并用 pytest 和 GitHub Actions 覆盖核心接口。
